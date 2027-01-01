@@ -88,4 +88,5 @@ Suggestions, feature requests and bug reports are welcome through the repository
 ## Author
 
 Yuzery Yusoff
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
